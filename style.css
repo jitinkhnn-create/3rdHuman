@@ -547,3 +547,24 @@ a.path span:not(.tag):not(.go2){color:var(--muted);font-size:.96rem}
 .lift{animation:lift 3.2s ease-in-out infinite alternate}
 .pagehead .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid color-mix(in srgb,var(--navy) 30%,transparent);box-shadow:none}
 @media (max-width:600px){.paths{grid-template-columns:1fr 1fr;gap:10px}a.path{padding:14px}a.path b{font-size:1.02rem}a.path span:not(.tag):not(.go2){font-size:.88rem}.go2{font-size:.86rem}}
+
+/* ---------- v18: podcast clips, photos ---------- */
+.clips{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.clip{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:20px;background:var(--surface);border:1px solid var(--line);min-width:0}
+.band .clip{background:var(--bg)}
+.clip .frame{border-radius:14px}
+.clip .tag{color:var(--muted)}
+.clip h3{color:var(--navy)}
+.clip p{color:var(--muted);font-size:.98rem}
+.pay-link{margin-top:auto;font-family:var(--f-display);font-weight:600;color:var(--pink);text-decoration:none}
+details.pay{margin-top:auto}
+details.pay > summary{cursor:pointer;list-style:none;display:inline-flex;padding:10px 18px;border-radius:999px;background:var(--grad);color:#fff;font-family:var(--f-display);font-weight:500}
+details.pay > summary::-webkit-details-marker{display:none}
+.paybox{margin-top:12px;padding:14px 16px;border-radius:14px;background:var(--soft);display:grid;gap:10px}
+.paysteps{margin:0;padding-left:1.2em;color:var(--ink);font-size:.98rem}
+figure.photo{margin:0 0 22px;border-radius:20px;overflow:hidden;background:var(--soft)}
+figure.photo img{display:block;width:100%;height:auto}
+figure.photo figcaption{padding:10px 14px;font-size:.92rem;color:var(--muted);background:var(--surface)}
+.hero-photo{margin:0;box-shadow:var(--shadow)}
+.portrait{margin:0;max-width:340px;justify-self:center;box-shadow:var(--shadow)}
+.me .avatar{flex:none;width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:3px solid #fff;box-shadow:0 0 0 2px var(--pink)}
