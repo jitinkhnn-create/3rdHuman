@@ -619,3 +619,12 @@ blockquote.sig{margin:6px 0 0;padding:0}
 blockquote.sig p{font-family:var(--f-display);font-size:1.25rem;color:var(--plum)}
 blockquote.sig span{color:var(--muted);font-size:.92rem}
 .seeall{display:inline-block;margin-top:10px;font-family:var(--f-display);font-weight:500;color:var(--pink);text-decoration:none}
+
+/* v20: bigger, higher hero picture; umbrella link in hero */
+@media (min-width:821px){
+ .sb-hero{padding-top:40px}
+ .sb-hero .wrap{grid-template-columns:1fr 1fr;align-items:start;gap:24px}
+ .sb-hero .hero-ill{width:100%;max-width:600px;justify-self:end;align-self:start;margin-top:-8px}
+}
+.sb-hero .seeall.top{margin-top:-6px}
+@media (max-width:820px){.sb-hero .hero-ill{max-width:400px;width:100%}}
