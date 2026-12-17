@@ -628,3 +628,5 @@ blockquote.sig span{color:var(--muted);font-size:.92rem}
 }
 .sb-hero .seeall.top{margin-top:-6px}
 @media (max-width:820px){.sb-hero .hero-ill{max-width:400px;width:100%}}
+a.goal-chip{text-decoration:none;align-self:flex-start}
+.sb-hero .goal-chip{margin-bottom:-4px}
