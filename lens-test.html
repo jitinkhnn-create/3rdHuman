@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which Lens Are You Wearing?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A free two-minute self-reflection from 3rd Human: find the lens that shapes your days, and one small way to take it off.">
+<meta property="og:title" content="Which Lens Are You Wearing?"><meta property="og:description" content="A free two-minute self-reflection from 3rd Human: find the lens that shapes your days, and one small way to take it off.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Noto+Sans+Devanagari:wght@500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>:root{--accent:var(--pink)}</style></head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="index.html"><img class="mark" src="img/logo-mark.png" alt="" width="240" height="165"><span>3rd Human</span></a><nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="lens-test.html" aria-current="page">Lens test</a><a href="library.html">Library</a><a href="sessions.html">Book a session</a><a href="about.html">About</a></nav></div></header>
+<main>
+<section class="pagehead ph-split"><div class="wrap">
+ <div class="stack"><span class="badge">Free · about 2 minutes · nothing is saved</span>
+  <h1>Which <span class="grad">lens</span> are you wearing?</h1>
+  <p class="lead">We all see life through lenses we picked up from family, school, friends and screens. Answer 12 quick questions to find the one that shapes your days the most, and one small way to start taking it off.</p>
+  <div class="row"><a class="btn" href="#test">Start the test</a></div>
+ </div>
+ <svg class="ill" viewBox="0 0 420 300" role="img" aria-label="A pair of spectacles being lifted away, revealing a clear, bright view">
+  <circle cx="210" cy="160" r="120" fill="var(--lilac)"/>
+  <circle cx="210" cy="170" r="44" fill="var(--pink)" opacity=".9"/>
+  <g stroke="var(--pink)" stroke-width="6" stroke-linecap="round" opacity=".6"><path d="M210 104v-16M162 124l-12-12M258 124l12-12M146 170h-16M274 170h16"/></g>
+  <g class="lift" fill="none" stroke="var(--navy)" stroke-width="7" stroke-linecap="round"><circle cx="150" cy="80" r="44"/><circle cx="270" cy="80" r="44"/><path d="M194 74q16-14 32 0"/></g>
+  <g class="lift" fill="none" stroke="var(--muted)" stroke-width="3" opacity=".55"><path d="M120 70q15-12 30 0t30 0M124 92q14 12 28 0t28 0"/></g>
+  <path d="M90 250q120-40 240 0" fill="none" stroke="var(--lilac2)" stroke-width="10" stroke-linecap="round"/>
+ </svg>
+</div></section>
+
+<section id="test"><div class="wrap">
+ <form class="lens-form" id="lensform" novalidate>
+  <fieldset class="who-q"><legend>First, I am…</legend><div class="chips"><input type="radio" name="role" id="r-students" value="students"><label for="r-students">A student (11 to 17)</label><input type="radio" name="role" id="r-college" value="college"><label for="r-college">A college student (18 to 23)</label><input type="radio" name="role" id="r-parents" value="parents"><label for="r-parents">A parent</label><input type="radio" name="role" id="r-adults" value="adults"><label for="r-adults">A working adult</label><input type="radio" name="role" id="r-other" value="other"><label for="r-other">Something else</label></div></fieldset>
+  <p class="small">For each line, choose how often it is true for you. There are no right or wrong answers.</p>
+  <fieldset class="stmt" data-lens="comparison"><legend><span class="n">1</span>I compare myself with others and feel I’m behind.</legend><div class="chips"><input type="radio" name="s0" id="s0-2" value="2"><label for="s0-2">Often</label><input type="radio" name="s0" id="s0-1" value="1"><label for="s0-1">Sometimes</label><input type="radio" name="s0" id="s0-0" value="0"><label for="s0-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="approval"><legend><span class="n">2</span>I worry about what people will think of my choices.</legend><div class="chips"><input type="radio" name="s1" id="s1-2" value="2"><label for="s1-2">Often</label><input type="radio" name="s1" id="s1-1" value="1"><label for="s1-1">Sometimes</label><input type="radio" name="s1" id="s1-0" value="0"><label for="s1-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="perfection"><legend><span class="n">3</span>A small mistake can spoil my whole day.</legend><div class="chips"><input type="radio" name="s2" id="s2-2" value="2"><label for="s2-2">Often</label><input type="radio" name="s2" id="s2-1" value="1"><label for="s2-1">Sometimes</label><input type="radio" name="s2" id="s2-0" value="0"><label for="s2-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="doubt"><legend><span class="n">4</span>A voice in my head says I’m not good enough.</legend><div class="chips"><input type="radio" name="s3" id="s3-2" value="2"><label for="s3-2">Often</label><input type="radio" name="s3" id="s3-1" value="1"><label for="s3-1">Sometimes</label><input type="radio" name="s3" id="s3-0" value="0"><label for="s3-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="hurry"><legend><span class="n">5</span>I lose interest when results don’t come quickly.</legend><div class="chips"><input type="radio" name="s4" id="s4-2" value="2"><label for="s4-2">Often</label><input type="radio" name="s4" id="s4-1" value="1"><label for="s4-1">Sometimes</label><input type="radio" name="s4" id="s4-0" value="0"><label for="s4-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="outside"><legend><span class="n">6</span>When something goes wrong, I first think about who caused it.</legend><div class="chips"><input type="radio" name="s5" id="s5-2" value="2"><label for="s5-2">Often</label><input type="radio" name="s5" id="s5-1" value="1"><label for="s5-1">Sometimes</label><input type="radio" name="s5" id="s5-0" value="0"><label for="s5-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="comparison"><legend><span class="n">7</span>Other people’s success makes me feel small.</legend><div class="chips"><input type="radio" name="s6" id="s6-2" value="2"><label for="s6-2">Often</label><input type="radio" name="s6" id="s6-1" value="1"><label for="s6-1">Sometimes</label><input type="radio" name="s6" id="s6-0" value="0"><label for="s6-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="approval"><legend><span class="n">8</span>I say yes when I really want to say no.</legend><div class="chips"><input type="radio" name="s7" id="s7-2" value="2"><label for="s7-2">Often</label><input type="radio" name="s7" id="s7-1" value="1"><label for="s7-1">Sometimes</label><input type="radio" name="s7" id="s7-0" value="0"><label for="s7-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="perfection"><legend><span class="n">9</span>If I can’t do something perfectly, I’d rather not start.</legend><div class="chips"><input type="radio" name="s8" id="s8-2" value="2"><label for="s8-2">Often</label><input type="radio" name="s8" id="s8-1" value="1"><label for="s8-1">Sometimes</label><input type="radio" name="s8" id="s8-0" value="0"><label for="s8-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="doubt"><legend><span class="n">10</span>I hold back my ideas in case I’m wrong.</legend><div class="chips"><input type="radio" name="s9" id="s9-2" value="2"><label for="s9-2">Often</label><input type="radio" name="s9" id="s9-1" value="1"><label for="s9-1">Sometimes</label><input type="radio" name="s9" id="s9-0" value="0"><label for="s9-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="hurry"><legend><span class="n">11</span>I reach for my phone whenever I feel bored or uneasy.</legend><div class="chips"><input type="radio" name="s10" id="s10-2" value="2"><label for="s10-2">Often</label><input type="radio" name="s10" id="s10-1" value="1"><label for="s10-1">Sometimes</label><input type="radio" name="s10" id="s10-0" value="0"><label for="s10-0">Rarely</label></div></fieldset><fieldset class="stmt" data-lens="outside"><legend><span class="n">12</span>I spend more energy on what others do than on what I can change.</legend><div class="chips"><input type="radio" name="s11" id="s11-2" value="2"><label for="s11-2">Often</label><input type="radio" name="s11" id="s11-1" value="1"><label for="s11-1">Sometimes</label><input type="radio" name="s11" id="s11-0" value="0"><label for="s11-0">Rarely</label></div></fieldset>
+  <div class="row"><button class="btn" type="submit" id="lens-go">Show my lens</button><span class="small" id="lens-hint">Answer all 12 to see your result.</span></div>
+ </form>
+ <div id="lens-result" class="lens-result" hidden aria-live="polite"></div>
+ <p class="small" style="margin-top:18px">This is a reflection tool to help you think, not a test or a diagnosis. If you are going through something very hard, please talk to someone you trust or call Tele-MANAS on 14416.</p>
+</div></section>
+<script>
+(function(){
+ var L={"comparison": {"name": "The comparison lens", "whisper": "\u201cEveryone else is ahead of me.\u201d", "cost": "You measure your life against other people\u2019s highlights, so you never feel enough.", "clear": "\u201cAm I a little better than I was yesterday?\u201d", "try": "Tonight, write down one thing you can do now that you couldn\u2019t do a year ago."}, "approval": {"name": "The approval lens", "whisper": "\u201cWhat will people say?\u201d", "cost": "Other people\u2019s opinions quietly make your decisions for you.", "clear": "\u201cWhat will I say about my own life?\u201d", "try": "This week, do one small thing only because it matters to you."}, "perfection": {"name": "The perfection lens", "whisper": "\u201cIf it isn\u2019t perfect, I\u2019ve failed.\u201d", "cost": "Fear of mistakes stops you from starting, or makes small slips feel huge.", "clear": "\u201cMistakes are how I learn.\u201d", "try": "Start one thing this week and allow it to be only 70% good."}, "doubt": {"name": "The doubt lens", "whisper": "\u201cI\u2019m not good enough.\u201d", "cost": "You hold back your ideas and talents before anyone else can judge them.", "clear": "\u201cMy first thought isn\u2019t always true.\u201d", "try": "Write down three things people have thanked you for. Read them aloud."}, "hurry": {"name": "The hurry lens", "whisper": "\u201cI need results now.\u201d", "cost": "In a world of instant everything, slow and steady growth feels like failure, and your phone fills every pause.", "clear": "\u201cSmall steps, every day, add up.\u201d", "try": "Give one thing that matters to you ten phone-free minutes a day for a week."}, "outside": {"name": "The outside lens", "whisper": "\u201cIt\u2019s their fault. If only they would change.\u201d", "cost": "Your energy goes to what others do, and little is left for what you can change.", "clear": "\u201cWhat part of this is in my hands?\u201d", "try": "Next time something goes wrong, write one thing you can do about it."}}, RP={"students": ["students.html", "3rd Human for students"], "college": ["college.html", "3rd Human for college students"], "parents": ["parents.html", "3rd Human for parents"], "adults": ["adults.html", "3rd Human for working adults"], "other": ["adults.html", "3rd Human for adults"]}, ROLE={"students": "A student (11 to 17)", "college": "A college student (18 to 23)", "parents": "A parent", "adults": "A working adult", "other": "Something else"};
+ var WA="https://wa.me/919910300702?text=";
+ var f=document.getElementById('lensform'), out=document.getElementById('lens-result'), hint=document.getElementById('lens-hint');
+ try{var pre=new URLSearchParams(location.search).get('for'); var el=pre&&document.getElementById('r-'+pre); if(el) el.checked=true;}catch(e){}
+ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var sc={}, missing=0;
+  f.querySelectorAll('fieldset.stmt').forEach(function(fs){
+   var c=fs.querySelector('input:checked'); fs.classList.toggle('miss',!c);
+   if(!c){missing++;return;} sc[fs.dataset.lens]=(sc[fs.dataset.lens]||0)+(+c.value);
+  });
+  if(missing){hint.textContent='Please answer '+missing+' more '+(missing==1?'line':'lines')+'.'; var m=f.querySelector('fieldset.miss'); if(m) m.scrollIntoView({behavior:'smooth',block:'center'}); return;}
+  var roleEl=f.querySelector('input[name=role]:checked'), role=roleEl?roleEl.value:'other';
+  var order=Object.keys(L).sort(function(a,b){return (sc[b]||0)-(sc[a]||0);});
+  var top=order[0], second=order[1], t=L[top], total=0; order.forEach(function(k){total+=sc[k]||0;});
+  var bars=order.map(function(k){var v=sc[k]||0; return '<div class="bar"><span class="bl">'+esc(L[k].name.replace('The ',''))+'</span><span class="bt"><i style="width:'+(v/4*100)+'%"></i></span><span class="bv">'+v+'/4</span></div>';}).join('');
+  var page=RP[role]||RP.other;
+  var msg='Hi Jitin, I took the lens test on 3rd Human. I am '+ROLE[role].replace(/^A /,'a ')+'. My strongest lens is '+t.name.replace('The ','the ')+' ('+(sc[top]||0)+'/4), then '+L[second].name.replace('The ','the ')+' ('+(sc[second]||0)+'/4). I would like to talk about it.';
+  var low = total<=4;
+  out.innerHTML =
+   '<span class="eyebrow">Your result</span>'+
+   (low ? '<h2>Your lenses look fairly clear right now.</h2><p class="lead">None of these lenses seems to be weighing on you much today. That is worth celebrating. The one that showed up most was <b>'+esc(t.name.toLowerCase())+'</b>.</p>'
+        : '<h2>You are most often wearing <span class="grad">'+esc(t.name.toLowerCase())+'</span>.</h2>')+
+   '<div class="lens-cards">'+
+    '<div><span class="tag">It whispers</span><p class="big">'+esc(t.whisper)+'</p></div>'+
+    '<div><span class="tag">What it costs you</span><p>'+esc(t.cost)+'</p></div>'+
+    '<div class="clear"><span class="tag">The clear lens says</span><p class="big">'+esc(t.clear)+'</p></div>'+
+    '<div class="try"><span class="tag">Try this, this week</span><p>'+esc(t.try)+'</p></div>'+
+   '</div>'+
+   '<div class="bars"><span class="tag">All six lenses</span>'+bars+'</div>'+
+   '<div class="next"><h3>Your next step</h3><div class="row">'+
+    '<a class="btn" href="'+WA+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Send my result to Jitin on WhatsApp</a>'+
+    '<a class="btn ghost" href="'+page[0]+'">See '+esc(page[1])+'</a></div>'+
+    '<p class="small">Sending is optional. It opens WhatsApp with your result written for you, and you decide whether to send it. Your first 15-minute conversation is free.</p>'+
+    '<button type="button" class="again" id="lens-again">Take the test again</button></div>';
+  out.hidden=false; hint.textContent='Answer all 12 to see your result.';
+  document.getElementById('lens-again').addEventListener('click',function(){f.reset(); out.hidden=true; f.querySelectorAll('.miss').forEach(function(x){x.classList.remove('miss');}); f.scrollIntoView({behavior:'smooth'});});
+  out.scrollIntoView({behavior:'smooth',block:'start'});
+ });
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+<div class="stack" style="gap:6px"><strong>3rd Human</strong><span>A circle of people who stand for each other.</span><span>Ekay. We are One.</span><span>Created by Jitin Khanna.</span></div>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="students.html">Students</a><a href="college.html">College</a><a href="parents.html">Parents</a><a href="adults.html">Working adults</a><a href="schools.html">Schools &amp; colleges</a><a href="lens-test.html">Lens test</a><a href="library.html">Library</a><a href="free-chapter.html">Free chapter</a><a href="sessions.html">Book a session</a><a href="about.html">About</a><a href="books.html">Books</a><a href="podcasts.html">Podcasts</a><a href="tools.html">Tools</a><a href="onee.html">Onee</a><a href="dream-world.html">Dream World</a></nav>
+<div class="stack" style="gap:6px"><span>Write to us</span><span class="contact">jitin.khnn@gmail.com</span><span class="contact">+91 99103 00702</span><a href="https://wa.me/919910300702?text=Hi%20Jitin%2C%20I%20found%203rd%20Human%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">Message on WhatsApp</a></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/919910300702?text=Hi%20Jitin%2C%20I%20found%203rd%20Human%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" aria-label="Message Jitin on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Talk to us</span></a>
+</body></html>
